@@ -1,0 +1,21 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <rect width="200" height="200" fill="#0F111A"/>
+
+  <defs>
+    <linearGradient id="nebulaGradDark" x1="0" y1="0" x2="200" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8A85FF"/>
+      <stop offset="100%" stop-color="#26E1FF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer swirl -->
+  <path d="M100 20 C40 20 20 80 60 110 C20 140 40 200 100 180 C160 200 180 140 140 110 C180 80 160 20 100 20Z"
+        stroke="url(#nebulaGradDark)" stroke-width="10" fill="none" stroke-linecap="round"/>
+
+  <!-- Inner flow curve -->
+  <path d="M70 85 C90 60 130 60 150 85"
+        stroke="#FFC93C" stroke-width="6" fill="none" stroke-linecap="round"/>
+
+  <!-- Center glow -->
+  <circle cx="100" cy="100" r="10" fill="#26E1FF"/>
+</svg>

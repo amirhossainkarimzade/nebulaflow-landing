@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="description" content="NebulaFlow helps you design, deploy, and monitor powerful no-code workflows with real-time insights, 50+ integrations, and blazing-fast automation tools." />
+  <title>NebulaFlow – Automate the Future of Your Workflows</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="manifest" href="manifest.json" />
+</head>
+<body>
+  <!-- Page wrapper -->
+  <div class="page">
+    <!-- Navbar -->
+    <header class="navbar">
+      <div class="nav-left">
+        <img src="assets/logo-nebula-light.svg" alt="NebulaFlow logo" class="logo logo-light" />
+        <img src="assets/logo-nebula-dark.svg" alt="NebulaFlow logo" class="logo logo-dark" />
+        <span class="brand-name">NebulaFlow</span>
+      </div>
+
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#stats">Why NebulaFlow</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-right">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          🌙
+        </button>
+        <a href="#" class="nav-link">Sign in</a>
+        <a href="#pricing" class="btn btn-primary">Get Started</a>
+
+        <button class="nav-burger" id="navBurger" aria-label="Open menu">
+          ☰
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile menu (we'll style later) -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#features">Features</a>
+      <a href="#stats">Why NebulaFlow</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="#" class="nav-link">Sign in</a>
+      <a href="#pricing" class="btn btn-primary full-width">Get Started</a>
+    </div>
+
+    <!-- Hero section -->
+    <main>
+      <section id="hero" class="hero scroll-section">
+        <div class="hero-content">
+          <div class="hero-badge">New • Workflow Automation SaaS</div>
+          <h1>Automate the Future of Your Workflows</h1>
+          <p>
+            NebulaFlow helps modern teams design, deploy, and monitor powerful
+            automations without writing a single line of code.
+          </p>
+          <div class="hero-actions">
+            <a href="#pricing" class="btn btn-primary">Get Started</a>
+            <a href="#" class="btn btn-ghost">Watch Demo ▷</a>
+          </div>
+          <div class="hero-trust-row">
+            <span>Trusted by teams at</span>
+            <div class="trust-logos">
+              <span>NovaLabs</span>
+              <span>FlowOps</span>
+              <span>Cloudify</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card main-card">
+            <div class="hero-card-header">
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+
+            <div class="hero-flow">
+              <div class="flow-node">Trigger</div>
+              <div class="flow-connector"></div>
+              <div class="flow-node">Transform</div>
+              <div class="flow-connector"></div>
+              <div class="flow-node">Notify</div>
+            </div>
+          </div>
+          <div class="hero-floating-card hero-floating-card-top">
+            5K+ automated workflows
+          </div>
+          <div class="hero-floating-card hero-floating-card-bottom">
+            99.9% uptime
+          </div>
+        </div>
+      </section>
+
+      <!-- placeholder sections to be filled later -->
+      <section id="features" class="section scroll-section">
+        <h2>Built for modern teams</h2>
+        <p class="section-subtitle">
+          Powerful features to design, deploy, and monitor automations.
+        </p>
+      
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon">🧩</div>
+            <h3>Visual flow builder</h3>
+            <p>
+              Design powerful workflows with a drag-and-drop canvas that your entire
+              team can understand at a glance.
+            </p>
+            <ul class="feature-list">
+              <li>No-code editor</li>
+              <li>Reusable blocks</li>
+              <li>Instant preview</li>
+            </ul>
+          </article>
+      
+          <article class="feature-card">
+            <div class="feature-icon">🔗</div>
+            <h3>50+ integrations</h3>
+            <p>
+              Connect your favorite tools in minutes with prebuilt connectors for
+              CRMs, databases, messaging, and more.
+            </p>
+            <ul class="feature-list">
+              <li>REST &amp; webhooks</li>
+              <li>Databases &amp; queues</li>
+              <li>Slack, email &amp; SMS</li>
+            </ul>
+          </article>
+      
+          <article class="feature-card">
+            <div class="feature-icon">📊</div>
+            <h3>Monitoring & alerts</h3>
+            <p>
+              Ship flows with confidence using real-time logs, metrics, and alerting
+              when something goes wrong.
+            </p>
+            <ul class="feature-list">
+              <li>Live run history</li>
+              <li>Failure alerts</li>
+              <li>Latency insights</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+      
+      <section id="stats" class="section section-muted scroll-section">
+        <div class="section-header-row">
+          <div>
+            <h2>Why teams stay with NebulaFlow</h2>
+            <p class="section-subtitle">
+              Reliable infrastructure and real-time visibility so your automations
+              keep running even when everything else is on fire.
+            </p>
+          </div>
+        </div>
+      
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-value">5K+</div>
+            <div class="stat-label">Automated workflows</div>
+            <p class="stat-desc">From onboarding to billing and incident response.</p>
+          </div>
+      
+          <div class="stat-card">
+            <div class="stat-value">99.9%</div>
+            <div class="stat-label">Uptime</div>
+            <p class="stat-desc">Battle-tested infrastructure your team can trust.</p>
+          </div>
+      
+          <div class="stat-card">
+            <div class="stat-value">50+</div>
+            <div class="stat-label">Integrations</div>
+            <p class="stat-desc">Connect CRMs, databases, queues, and messaging tools.</p>
+          </div>
+      
+          <div class="stat-card">
+            <div class="stat-value">2×</div>
+            <div class="stat-label">Faster shipping</div>
+            <p class="stat-desc">Ship flows in days instead of weeks of custom code.</p>
+          </div>
+        </div>
+      </section>
+      
+
+      <section id="how-it-works" class="section scroll-section">
+        <h2>Automate in three simple steps</h2>
+        <p class="section-subtitle">
+          Go from idea to production-ready workflows without wrestling with brittle scripts.
+        </p>
+      
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-number">1</div>
+            <h3>Connect your tools</h3>
+            <p>
+              Link your databases, queues, CRMs, and messaging apps with prebuilt connectors.
+            </p>
+            <span class="step-tag">5 min setup</span>
+          </article>
+      
+          <article class="step-card">
+            <div class="step-number">2</div>
+            <h3>Design your flows</h3>
+            <p>
+              Use the visual canvas to orchestrate triggers, conditions, and actions.
+            </p>
+            <span class="step-tag">No-code editor</span>
+          </article>
+      
+          <article class="step-card">
+            <div class="step-number">3</div>
+            <h3>Deploy & monitor</h3>
+            <p>
+              Ship your flow, watch runs in real time, and get alerted when something breaks.
+            </p>
+            <span class="step-tag">Realtime insights</span>
+          </article>
+        </div>
+      </section>
+      
+
+      <section id="pricing" class="section scroll-section">
+        <h2>Simple, scalable pricing</h2>
+        <p class="section-subtitle">
+          Start free, then upgrade as your team and automations grow.
+        </p>
+      
+        <div class="billing-toggle">
+          <span class="billing-label active" data-billing="monthly">Monthly</span>
+          <div class="billing-switch" id="billingSwitch">
+            <div class="billing-thumb"></div>
+          </div>
+          <span class="billing-label" data-billing="yearly">
+            Yearly <span class="billing-save">Save 20%</span>
+          </span>
+        </div>
+      
+        <div class="pricing-grid">
+          <article class="pricing-card">
+            <h3>Starter</h3>
+            <p class="pricing-subtitle">For small teams automating their first flows.</p>
+            <div class="pricing-price">
+              <span class="price-amount" data-monthly="$19" data-yearly="$15">$19</span>
+              <span class="price-period">/month</span>
+            </div>
+            <ul class="pricing-features">
+              <li>Up to 5 active workflows</li>
+              <li>10K runs per month</li>
+              <li>Community support</li>
+            </ul>
+            <a href="#" class="btn btn-ghost full-width">Get Starter</a>
+          </article>
+      
+          <article class="pricing-card pricing-featured">
+            <div class="pricing-badge">Most popular</div>
+            <h3>Pro</h3>
+            <p class="pricing-subtitle">For teams running mission-critical automations.</p>
+            <div class="pricing-price">
+              <span class="price-amount" data-monthly="$49" data-yearly="$39">$49</span>
+              <span class="price-period">/month</span>
+            </div>
+            <ul class="pricing-features">
+              <li>Unlimited active workflows</li>
+              <li>100K runs per month</li>
+              <li>Priority support</li>
+              <li>Advanced monitoring</li>
+            </ul>
+            <a href="#" class="btn btn-primary full-width">Get Pro</a>
+          </article>
+      
+          <article class="pricing-card">
+            <h3>Enterprise</h3>
+            <p class="pricing-subtitle">For orgs that need scale, security, and control.</p>
+            <div class="pricing-price">
+              <span class="price-amount" data-monthly="Custom" data-yearly="Custom">Custom</span>
+            </div>
+            <ul class="pricing-features">
+              <li>Dedicated infrastructure</li>
+              <li>SOC2 & SSO</li>
+              <li>Custom SLAs</li>
+              <li>Dedicated CSM</li>
+            </ul>
+            <a href="#" class="btn btn-ghost full-width">Contact sales</a>
+          </article>
+        </div>
+      </section>
+      
+
+      <section id="faq" class="section scroll-section">
+        <h2>Frequently asked questions</h2>
+        <p class="section-subtitle">
+          Can’t find what you’re looking for? Reach out to our team and we’ll help you out.
+        </p>
+      
+        <div class="faq-list">
+          <article class="faq-item">
+            <button class="faq-question">
+              <span>How does the free trial work?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                You get full access to the Pro plan for 14 days. No credit card required.
+                Your flows keep running even if you don’t upgrade immediately.
+              </p>
+            </div>
+          </article>
+      
+          <article class="faq-item">
+            <button class="faq-question">
+              <span>Can I cancel my subscription at any time?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Yes, you can cancel with a single click from your billing settings. Your
+                subscription remains active until the end of the current billing period.
+              </p>
+            </div>
+          </article>
+      
+          <article class="faq-item">
+            <button class="faq-question">
+              <span>Do you offer discounts for startups or students?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                We love supporting early teams. Contact us and we’ll see how we can help.
+              </p>
+            </div>
+          </article>
+      
+          <article class="faq-item">
+            <button class="faq-question">
+              <span>Is NebulaFlow safe for enterprise workloads?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Yes. We offer SSO, audit logs, role-based access control, and dedicated
+                environments for enterprise customers.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+      
+    </main>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> NebulaFlow. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

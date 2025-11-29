@@ -1,0 +1,19 @@
+{
+    "name": "NebulaFlow",
+    "short_name": "NebulaFlow",
+    "description": "Design, deploy and monitor no-code workflows with real-time insights.",
+    "start_url": "index.html",
+    "scope": "./",
+    "display": "standalone",
+    "theme_color": "#6C63FF",
+    "background_color": "#0F111A",
+    "icons": [
+      {
+        "src": "assets/favicon.png",
+        "sizes": "512x512",
+        "type": "image/png",
+        "purpose": "any maskable"
+      }
+    ]
+  }
+  
