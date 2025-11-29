@@ -6,9 +6,7 @@ html {
     padding-top: 3.5rem;
     padding-bottom: 3rem;
   }
-  .hero.scroll-section {
-    min-height: calc(100vh - 80px);
-  }
+  
 
 :root {
     --bg: #f5f6fa;
